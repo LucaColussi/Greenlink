@@ -1,0 +1,9 @@
+[submodule "app"]
+	path = app
+	url = https://github.com/LucaColussi/app.git
+[submodule "api"]
+	path = api
+	url = https://github.com/LucaColussi/api.git
+[submodule "docs"]
+	path = docs
+	url = https://github.com/LucaColussi/docs.git
